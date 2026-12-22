@@ -1,0 +1,3691 @@
+{
+  "schema_version": 1,
+  "source": "Brazilian E-Commerce Public Dataset by Olist (2016–2018)",
+  "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+  "data_license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "exported_at_utc": "2026-12-22T04:35:51.360873+00:00",
+  "scopes": {
+    "All": {
+      "kpi": {
+        "total_revenue": 13221498.11,
+        "total_orders": 99441,
+        "unique_customers": 96096,
+        "delivered_orders": 96478,
+        "average_order_value": 137.04,
+        "delivery_completion_rate": 97.02
+      },
+      "trend": [
+        {
+          "period": "2016-09",
+          "revenue": 134.97
+        },
+        {
+          "period": "2016-10",
+          "revenue": 40325.11
+        },
+        {
+          "period": "2016-12",
+          "revenue": 10.9
+        },
+        {
+          "period": "2017-01",
+          "revenue": 111798.36
+        },
+        {
+          "period": "2017-02",
+          "revenue": 234223.4
+        },
+        {
+          "period": "2017-03",
+          "revenue": 359198.85
+        },
+        {
+          "period": "2017-04",
+          "revenue": 340669.68
+        },
+        {
+          "period": "2017-05",
+          "revenue": 489338.25
+        },
+        {
+          "period": "2017-06",
+          "revenue": 421923.37
+        },
+        {
+          "period": "2017-07",
+          "revenue": 481604.52
+        },
+        {
+          "period": "2017-08",
+          "revenue": 554699.7
+        },
+        {
+          "period": "2017-09",
+          "revenue": 607399.67
+        },
+        {
+          "period": "2017-10",
+          "revenue": 648247.65
+        },
+        {
+          "period": "2017-11",
+          "revenue": 987765.37
+        },
+        {
+          "period": "2017-12",
+          "revenue": 726033.19
+        },
+        {
+          "period": "2018-01",
+          "revenue": 924645.0
+        },
+        {
+          "period": "2018-02",
+          "revenue": 826437.13
+        },
+        {
+          "period": "2018-03",
+          "revenue": 953356.25
+        },
+        {
+          "period": "2018-04",
+          "revenue": 973534.09
+        },
+        {
+          "period": "2018-05",
+          "revenue": 977544.69
+        },
+        {
+          "period": "2018-06",
+          "revenue": 856077.86
+        },
+        {
+          "period": "2018-07",
+          "revenue": 867953.46
+        },
+        {
+          "period": "2018-08",
+          "revenue": 838576.64
+        }
+      ],
+      "categories": [
+        {
+          "category": "health_beauty",
+          "revenue": 1233131.72,
+          "items_sold": 9465,
+          "orders": 8647
+        },
+        {
+          "category": "watches_gifts",
+          "revenue": 1166176.98,
+          "items_sold": 5859,
+          "orders": 5495
+        },
+        {
+          "category": "bed_bath_table",
+          "revenue": 1023434.76,
+          "items_sold": 10953,
+          "orders": 9272
+        },
+        {
+          "category": "sports_leisure",
+          "revenue": 954852.55,
+          "items_sold": 8431,
+          "orders": 7530
+        },
+        {
+          "category": "computers_accessories",
+          "revenue": 888724.61,
+          "items_sold": 7644,
+          "orders": 6530
+        },
+        {
+          "category": "furniture_decor",
+          "revenue": 711927.69,
+          "items_sold": 8160,
+          "orders": 6307
+        },
+        {
+          "category": "housewares",
+          "revenue": 615628.69,
+          "items_sold": 6795,
+          "orders": 5743
+        },
+        {
+          "category": "cool_stuff",
+          "revenue": 610204.1,
+          "items_sold": 3718,
+          "orders": 3559
+        },
+        {
+          "category": "auto",
+          "revenue": 578966.65,
+          "items_sold": 4140,
+          "orders": 3810
+        },
+        {
+          "category": "toys",
+          "revenue": 471286.48,
+          "items_sold": 4030,
+          "orders": 3804
+        },
+        {
+          "category": "garden_tools",
+          "revenue": 470495.28,
+          "items_sold": 4268,
+          "orders": 3448
+        },
+        {
+          "category": "baby",
+          "revenue": 400421.84,
+          "items_sold": 2982,
+          "orders": 2809
+        },
+        {
+          "category": "perfumery",
+          "revenue": 390144.65,
+          "items_sold": 3340,
+          "orders": 3086
+        },
+        {
+          "category": "telephony",
+          "revenue": 309860.23,
+          "items_sold": 4430,
+          "orders": 4093
+        },
+        {
+          "category": "office_furniture",
+          "revenue": 268154.31,
+          "items_sold": 1668,
+          "orders": 1254
+        },
+        {
+          "category": "stationery",
+          "revenue": 223788.69,
+          "items_sold": 2466,
+          "orders": 2264
+        },
+        {
+          "category": "computers",
+          "revenue": 218684.14,
+          "items_sold": 199,
+          "orders": 177
+        },
+        {
+          "category": "pet_shop",
+          "revenue": 211695.64,
+          "items_sold": 1924,
+          "orders": 1688
+        },
+        {
+          "category": "musical_instruments",
+          "revenue": 184315.74,
+          "items_sold": 651,
+          "orders": 611
+        },
+        {
+          "category": "small_appliances",
+          "revenue": 182754.12,
+          "items_sold": 658,
+          "orders": 609
+        },
+        {
+          "category": "Unknown",
+          "revenue": 170726.63,
+          "items_sold": 1537,
+          "orders": 1392
+        },
+        {
+          "category": "electronics",
+          "revenue": 155043.93,
+          "items_sold": 2729,
+          "orders": 2517
+        },
+        {
+          "category": "fashion_bags_accessories",
+          "revenue": 149329.39,
+          "items_sold": 1985,
+          "orders": 1820
+        },
+        {
+          "category": "consoles_games",
+          "revenue": 148003.37,
+          "items_sold": 1089,
+          "orders": 1018
+        },
+        {
+          "category": "construction_tools_construction",
+          "revenue": 142108.49,
+          "items_sold": 916,
+          "orders": 736
+        },
+        {
+          "category": "luggage_accessories",
+          "revenue": 138701.63,
+          "items_sold": 1077,
+          "orders": 1019
+        },
+        {
+          "category": "home_appliances_2",
+          "revenue": 107953.95,
+          "items_sold": 231,
+          "orders": 227
+        },
+        {
+          "category": "home_construction",
+          "revenue": 81407.57,
+          "items_sold": 596,
+          "orders": 483
+        },
+        {
+          "category": "home_appliances",
+          "revenue": 78832.48,
+          "items_sold": 754,
+          "orders": 747
+        },
+        {
+          "category": "agro_industry_and_commerce",
+          "revenue": 70566.1,
+          "items_sold": 206,
+          "orders": 177
+        },
+        {
+          "category": "furniture_living_room",
+          "revenue": 67350.7,
+          "items_sold": 495,
+          "orders": 414
+        },
+        {
+          "category": "home_confort",
+          "revenue": 58008.45,
+          "items_sold": 429,
+          "orders": 392
+        },
+        {
+          "category": "fixed_telephony",
+          "revenue": 55315.21,
+          "items_sold": 255,
+          "orders": 212
+        },
+        {
+          "category": "air_conditioning",
+          "revenue": 53323.56,
+          "items_sold": 289,
+          "orders": 246
+        },
+        {
+          "category": "audio",
+          "revenue": 50570.6,
+          "items_sold": 362,
+          "orders": 348
+        },
+        {
+          "category": "small_appliances_home_oven_and_coffee",
+          "revenue": 46589.56,
+          "items_sold": 73,
+          "orders": 72
+        },
+        {
+          "category": "kitchen_dining_laundry_garden_furniture",
+          "revenue": 45531.98,
+          "items_sold": 274,
+          "orders": 241
+        },
+        {
+          "category": "books_general_interest",
+          "revenue": 45302.15,
+          "items_sold": 537,
+          "orders": 496
+        },
+        {
+          "category": "construction_tools_lights",
+          "revenue": 39957.0,
+          "items_sold": 301,
+          "orders": 242
+        },
+        {
+          "category": "construction_tools_safety",
+          "revenue": 38773.22,
+          "items_sold": 183,
+          "orders": 159
+        },
+        {
+          "category": "industry_commerce_and_business",
+          "revenue": 38498.81,
+          "items_sold": 265,
+          "orders": 232
+        },
+        {
+          "category": "food",
+          "revenue": 28731.15,
+          "items_sold": 499,
+          "orders": 441
+        },
+        {
+          "category": "market_place",
+          "revenue": 27795.77,
+          "items_sold": 305,
+          "orders": 274
+        },
+        {
+          "category": "costruction_tools_garden",
+          "revenue": 25096.28,
+          "items_sold": 232,
+          "orders": 190
+        },
+        {
+          "category": "art",
+          "revenue": 23657.3,
+          "items_sold": 197,
+          "orders": 195
+        },
+        {
+          "category": "fashion_shoes",
+          "revenue": 23001.46,
+          "items_sold": 257,
+          "orders": 235
+        },
+        {
+          "category": "drinks",
+          "revenue": 21529.84,
+          "items_sold": 361,
+          "orders": 287
+        },
+        {
+          "category": "signaling_and_security",
+          "revenue": 21315.05,
+          "items_sold": 197,
+          "orders": 138
+        },
+        {
+          "category": "furniture_bedroom",
+          "revenue": 19051.8,
+          "items_sold": 103,
+          "orders": 90
+        },
+        {
+          "category": "books_technical",
+          "revenue": 18702.23,
+          "items_sold": 263,
+          "orders": 256
+        },
+        {
+          "category": "costruction_tools_tools",
+          "revenue": 15903.95,
+          "items_sold": 103,
+          "orders": 97
+        },
+        {
+          "category": "food_drink",
+          "revenue": 14942.88,
+          "items_sold": 269,
+          "orders": 221
+        },
+        {
+          "category": "fashion_male_clothing",
+          "revenue": 10452.33,
+          "items_sold": 125,
+          "orders": 106
+        },
+        {
+          "category": "fashion_underwear_beach",
+          "revenue": 9305.95,
+          "items_sold": 127,
+          "orders": 117
+        },
+        {
+          "category": "christmas_supplies",
+          "revenue": 8737.84,
+          "items_sold": 150,
+          "orders": 125
+        },
+        {
+          "category": "tablets_printing_image",
+          "revenue": 7528.41,
+          "items_sold": 83,
+          "orders": 79
+        },
+        {
+          "category": "cine_photo",
+          "revenue": 6674.47,
+          "items_sold": 70,
+          "orders": 63
+        },
+        {
+          "category": "music",
+          "revenue": 6034.35,
+          "items_sold": 38,
+          "orders": 38
+        },
+        {
+          "category": "dvds_blu_ray",
+          "revenue": 4542.59,
+          "items_sold": 61,
+          "orders": 56
+        },
+        {
+          "category": "party_supplies",
+          "revenue": 4465.19,
+          "items_sold": 42,
+          "orders": 38
+        },
+        {
+          "category": "books_imported",
+          "revenue": 4418.86,
+          "items_sold": 57,
+          "orders": 50
+        },
+        {
+          "category": "furniture_mattress_and_upholstery",
+          "revenue": 4323.38,
+          "items_sold": 37,
+          "orders": 37
+        },
+        {
+          "category": "portateis_cozinha_e_preparadores_de_alimentos",
+          "revenue": 3933.63,
+          "items_sold": 14,
+          "orders": 13
+        },
+        {
+          "category": "fashio_female_clothing",
+          "revenue": 2634.94,
+          "items_sold": 45,
+          "orders": 36
+        },
+        {
+          "category": "fashion_sport",
+          "revenue": 2094.52,
+          "items_sold": 29,
+          "orders": 26
+        },
+        {
+          "category": "la_cuisine",
+          "revenue": 2054.99,
+          "items_sold": 14,
+          "orders": 13
+        },
+        {
+          "category": "arts_and_craftmanship",
+          "revenue": 1814.01,
+          "items_sold": 24,
+          "orders": 23
+        },
+        {
+          "category": "diapers_and_hygiene",
+          "revenue": 1500.79,
+          "items_sold": 37,
+          "orders": 25
+        },
+        {
+          "category": "pc_gamer",
+          "revenue": 1306.95,
+          "items_sold": 8,
+          "orders": 7
+        },
+        {
+          "category": "flowers",
+          "revenue": 1110.04,
+          "items_sold": 33,
+          "orders": 29
+        },
+        {
+          "category": "home_comfort_2",
+          "revenue": 760.27,
+          "items_sold": 30,
+          "orders": 24
+        },
+        {
+          "category": "cds_dvds_musicals",
+          "revenue": 730.0,
+          "items_sold": 14,
+          "orders": 12
+        },
+        {
+          "category": "fashion_childrens_clothes",
+          "revenue": 519.95,
+          "items_sold": 7,
+          "orders": 7
+        },
+        {
+          "category": "security_and_services",
+          "revenue": 283.29,
+          "items_sold": 2,
+          "orders": 2
+        }
+      ],
+      "top_states": [
+        {
+          "state": "SP",
+          "revenue": 5067633.16
+        },
+        {
+          "state": "RJ",
+          "revenue": 1759651.13
+        },
+        {
+          "state": "MG",
+          "revenue": 1552481.83
+        },
+        {
+          "state": "RS",
+          "revenue": 728897.47
+        },
+        {
+          "state": "PR",
+          "revenue": 666063.51
+        },
+        {
+          "state": "SC",
+          "revenue": 507012.13
+        },
+        {
+          "state": "BA",
+          "revenue": 493584.14
+        },
+        {
+          "state": "DF",
+          "revenue": 296498.41
+        },
+        {
+          "state": "GO",
+          "revenue": 282836.7
+        },
+        {
+          "state": "ES",
+          "revenue": 268643.45
+        }
+      ],
+      "customer_metrics": {
+        "delivered_customers": 93358,
+        "repeat_customers": 2801,
+        "repeat_rate": 3.0002784978255748
+      },
+      "segments": [
+        {
+          "segment": "One-time / older",
+          "customers": 72778,
+          "revenue": 10035714.16,
+          "avg_recency_days": 286.37155459
+        },
+        {
+          "segment": "Recent first-time",
+          "customers": 17779,
+          "revenue": 2457375.2,
+          "avg_recency_days": 45.21486023
+        },
+        {
+          "segment": "Returning / older",
+          "customers": 2190,
+          "revenue": 563538.66,
+          "avg_recency_days": 269.5260274
+        },
+        {
+          "segment": "High-value active repeat",
+          "customers": 381,
+          "revenue": 142558.67,
+          "avg_recency_days": 46.35170604
+        },
+        {
+          "segment": "Active repeat",
+          "customers": 230,
+          "revenue": 22311.42,
+          "avg_recency_days": 45.93478261
+        }
+      ],
+      "cohort": {
+        "month": [
+          "2016-09",
+          "2016-10",
+          "2016-12",
+          "2017-01",
+          "2017-02",
+          "2017-03",
+          "2017-04",
+          "2017-05",
+          "2017-06",
+          "2017-07",
+          "2017-08",
+          "2017-09",
+          "2017-10",
+          "2017-11",
+          "2017-12",
+          "2018-01",
+          "2018-02",
+          "2018-03",
+          "2018-04",
+          "2018-05",
+          "2018-06",
+          "2018-07",
+          "2018-08"
+        ],
+        "age": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "rates": [
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.4,
+            0.0,
+            0.0,
+            0.4,
+            0.0,
+            0.4,
+            0.0
+          ],
+          [
+            100.0,
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            100.0,
+            0.3,
+            0.3,
+            0.1,
+            0.4,
+            0.1,
+            0.4,
+            0.1,
+            0.1,
+            0.0,
+            0.4,
+            0.1,
+            0.7
+          ],
+          [
+            100.0,
+            0.2,
+            0.3,
+            0.1,
+            0.4,
+            0.1,
+            0.2,
+            0.2,
+            0.1,
+            0.2,
+            0.1,
+            0.3,
+            0.1
+          ],
+          [
+            100.0,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.2,
+            0.2,
+            0.3,
+            0.3,
+            0.1,
+            0.4,
+            0.1,
+            0.2
+          ],
+          [
+            100.0,
+            0.6,
+            0.2,
+            0.2,
+            0.3,
+            0.3,
+            0.4,
+            0.3,
+            0.3,
+            0.2,
+            0.3,
+            0.1,
+            0.0
+          ],
+          [
+            100.0,
+            0.5,
+            0.5,
+            0.3,
+            0.3,
+            0.3,
+            0.4,
+            0.1,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.2
+          ],
+          [
+            100.0,
+            0.5,
+            0.4,
+            0.4,
+            0.3,
+            0.4,
+            0.4,
+            0.2,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.2
+          ],
+          [
+            100.0,
+            0.5,
+            0.3,
+            0.2,
+            0.3,
+            0.2,
+            0.3,
+            0.1,
+            0.2,
+            0.3,
+            0.2,
+            0.3,
+            0.1
+          ],
+          [
+            100.0,
+            0.7,
+            0.3,
+            0.3,
+            0.3,
+            0.5,
+            0.3,
+            0.3,
+            0.1,
+            0.1,
+            0.2,
+            0.2,
+            null
+          ],
+          [
+            100.0,
+            0.7,
+            0.5,
+            0.3,
+            0.4,
+            0.2,
+            0.2,
+            0.2,
+            0.3,
+            0.2,
+            0.2,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.7,
+            0.3,
+            0.1,
+            0.2,
+            0.2,
+            0.2,
+            0.4,
+            0.3,
+            0.2,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.6,
+            0.4,
+            0.2,
+            0.2,
+            0.2,
+            0.1,
+            0.2,
+            0.1,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.2,
+            0.3,
+            0.3,
+            0.3,
+            0.2,
+            0.2,
+            0.0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.3,
+            0.4,
+            0.3,
+            0.3,
+            0.2,
+            0.2,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.3,
+            0.4,
+            0.3,
+            0.3,
+            0.2,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.4,
+            0.3,
+            0.3,
+            0.1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.6,
+            0.3,
+            0.2,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.5,
+            0.3,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.4,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      },
+      "operations": {
+        "valid_deliveries": 96470,
+        "average_delivery_days": 12.496848761272934,
+        "on_time_rate": 93.22690992018245,
+        "average_review_score": 4.08642062404257,
+        "reviews": [
+          {
+            "score": 1,
+            "review_count": 11424
+          },
+          {
+            "score": 2,
+            "review_count": 3151
+          },
+          {
+            "score": 3,
+            "review_count": 8179
+          },
+          {
+            "score": 4,
+            "review_count": 19142
+          },
+          {
+            "score": 5,
+            "review_count": 57328
+          }
+        ],
+        "statuses": [
+          {
+            "status": "delivered",
+            "orders": 96478
+          },
+          {
+            "status": "shipped",
+            "orders": 1107
+          },
+          {
+            "status": "canceled",
+            "orders": 625
+          },
+          {
+            "status": "unavailable",
+            "orders": 609
+          },
+          {
+            "status": "invoiced",
+            "orders": 314
+          },
+          {
+            "status": "processing",
+            "orders": 301
+          },
+          {
+            "status": "created",
+            "orders": 5
+          },
+          {
+            "status": "approved",
+            "orders": 2
+          }
+        ],
+        "delivery_by_state": [
+          {
+            "state": "SP",
+            "delivered_orders": 40494,
+            "avg_days": 8.70057292,
+            "on_time_rate": 95.50550699
+          },
+          {
+            "state": "RJ",
+            "delivered_orders": 12350,
+            "avg_days": 15.23700405,
+            "on_time_rate": 87.89473684
+          },
+          {
+            "state": "MG",
+            "delivered_orders": 11354,
+            "avg_days": 11.94495332,
+            "on_time_rate": 95.42892373
+          },
+          {
+            "state": "RS",
+            "delivered_orders": 5344,
+            "avg_days": 15.24850299,
+            "on_time_rate": 93.91841317
+          },
+          {
+            "state": "PR",
+            "delivered_orders": 4923,
+            "avg_days": 11.93804591,
+            "on_time_rate": 95.95774934
+          },
+          {
+            "state": "SC",
+            "delivered_orders": 3546,
+            "avg_days": 14.90298928,
+            "on_time_rate": 91.79357022
+          },
+          {
+            "state": "BA",
+            "delivered_orders": 3256,
+            "avg_days": 19.27856265,
+            "on_time_rate": 87.83783784
+          },
+          {
+            "state": "DF",
+            "delivered_orders": 2080,
+            "avg_days": 12.89903846,
+            "on_time_rate": 94.32692308
+          },
+          {
+            "state": "ES",
+            "delivered_orders": 1995,
+            "avg_days": 15.72380952,
+            "on_time_rate": 89.27318296
+          },
+          {
+            "state": "GO",
+            "delivered_orders": 1957,
+            "avg_days": 15.53602453,
+            "on_time_rate": 93.4593766
+          },
+          {
+            "state": "PE",
+            "delivered_orders": 1593,
+            "avg_days": 18.39548023,
+            "on_time_rate": 90.39548023
+          },
+          {
+            "state": "CE",
+            "delivered_orders": 1279,
+            "avg_days": 21.20015637,
+            "on_time_rate": 86.23924941
+          },
+          {
+            "state": "PA",
+            "delivered_orders": 946,
+            "avg_days": 23.72515856,
+            "on_time_rate": 88.794926
+          },
+          {
+            "state": "MT",
+            "delivered_orders": 886,
+            "avg_days": 18.003386,
+            "on_time_rate": 94.01805869
+          },
+          {
+            "state": "MA",
+            "delivered_orders": 717,
+            "avg_days": 21.51185495,
+            "on_time_rate": 82.56624826
+          },
+          {
+            "state": "MS",
+            "delivered_orders": 701,
+            "avg_days": 15.54493581,
+            "on_time_rate": 90.29957204
+          },
+          {
+            "state": "PB",
+            "delivered_orders": 517,
+            "avg_days": 20.38878143,
+            "on_time_rate": 89.55512573
+          },
+          {
+            "state": "PI",
+            "delivered_orders": 476,
+            "avg_days": 19.39495798,
+            "on_time_rate": 86.13445378
+          },
+          {
+            "state": "RN",
+            "delivered_orders": 474,
+            "avg_days": 19.22362869,
+            "on_time_rate": 90.71729958
+          },
+          {
+            "state": "AL",
+            "delivered_orders": 397,
+            "avg_days": 24.50125945,
+            "on_time_rate": 78.58942065
+          },
+          {
+            "state": "SE",
+            "delivered_orders": 335,
+            "avg_days": 21.46268657,
+            "on_time_rate": 84.7761194
+          },
+          {
+            "state": "TO",
+            "delivered_orders": 274,
+            "avg_days": 17.59854015,
+            "on_time_rate": 90.1459854
+          },
+          {
+            "state": "RO",
+            "delivered_orders": 243,
+            "avg_days": 19.28395062,
+            "on_time_rate": 97.11934156
+          },
+          {
+            "state": "AM",
+            "delivered_orders": 145,
+            "avg_days": 26.35862069,
+            "on_time_rate": 97.24137931
+          },
+          {
+            "state": "AC",
+            "delivered_orders": 80,
+            "avg_days": 21.0,
+            "on_time_rate": 96.25
+          },
+          {
+            "state": "AP",
+            "delivered_orders": 67,
+            "avg_days": 27.17910448,
+            "on_time_rate": 97.01492537
+          },
+          {
+            "state": "RR",
+            "delivered_orders": 41,
+            "avg_days": 29.34146341,
+            "on_time_rate": 87.80487805
+          }
+        ]
+      }
+    },
+    "2016": {
+      "kpi": {
+        "total_revenue": 40470.98,
+        "total_orders": 329,
+        "unique_customers": 326,
+        "delivered_orders": 267,
+        "average_order_value": 151.58,
+        "delivery_completion_rate": 81.16
+      },
+      "trend": [
+        {
+          "period": "2016-09",
+          "revenue": 134.97
+        },
+        {
+          "period": "2016-10",
+          "revenue": 40325.11
+        },
+        {
+          "period": "2016-12",
+          "revenue": 10.9
+        }
+      ],
+      "categories": [
+        {
+          "category": "furniture_decor",
+          "revenue": 5690.52,
+          "items_sold": 65,
+          "orders": 49
+        },
+        {
+          "category": "perfumery",
+          "revenue": 4829.1,
+          "items_sold": 29,
+          "orders": 26
+        },
+        {
+          "category": "toys",
+          "revenue": 4106.5,
+          "items_sold": 24,
+          "orders": 22
+        },
+        {
+          "category": "consoles_games",
+          "revenue": 3619.36,
+          "items_sold": 7,
+          "orders": 7
+        },
+        {
+          "category": "health_beauty",
+          "revenue": 3574.22,
+          "items_sold": 43,
+          "orders": 37
+        },
+        {
+          "category": "watches_gifts",
+          "revenue": 2711.07,
+          "items_sold": 4,
+          "orders": 4
+        },
+        {
+          "category": "sports_leisure",
+          "revenue": 2012.15,
+          "items_sold": 17,
+          "orders": 17
+        },
+        {
+          "category": "baby",
+          "revenue": 1371.17,
+          "items_sold": 11,
+          "orders": 9
+        },
+        {
+          "category": "garden_tools",
+          "revenue": 1359.88,
+          "items_sold": 5,
+          "orders": 5
+        },
+        {
+          "category": "air_conditioning",
+          "revenue": 1349.29,
+          "items_sold": 8,
+          "orders": 4
+        },
+        {
+          "category": "office_furniture",
+          "revenue": 1300.88,
+          "items_sold": 6,
+          "orders": 6
+        },
+        {
+          "category": "housewares",
+          "revenue": 1287.07,
+          "items_sold": 12,
+          "orders": 9
+        },
+        {
+          "category": "auto",
+          "revenue": 1128.26,
+          "items_sold": 8,
+          "orders": 8
+        },
+        {
+          "category": "cool_stuff",
+          "revenue": 1046.1,
+          "items_sold": 7,
+          "orders": 7
+        },
+        {
+          "category": "market_place",
+          "revenue": 915.29,
+          "items_sold": 11,
+          "orders": 5
+        },
+        {
+          "category": "fixed_telephony",
+          "revenue": 704.88,
+          "items_sold": 5,
+          "orders": 5
+        },
+        {
+          "category": "pet_shop",
+          "revenue": 689.68,
+          "items_sold": 4,
+          "orders": 4
+        },
+        {
+          "category": "computers_accessories",
+          "revenue": 669.02,
+          "items_sold": 12,
+          "orders": 12
+        },
+        {
+          "category": "bed_bath_table",
+          "revenue": 478.99,
+          "items_sold": 8,
+          "orders": 5
+        },
+        {
+          "category": "fashion_bags_accessories",
+          "revenue": 384.2,
+          "items_sold": 9,
+          "orders": 8
+        },
+        {
+          "category": "industry_commerce_and_business",
+          "revenue": 359.6,
+          "items_sold": 4,
+          "orders": 3
+        },
+        {
+          "category": "telephony",
+          "revenue": 228.29,
+          "items_sold": 8,
+          "orders": 7
+        },
+        {
+          "category": "audio",
+          "revenue": 156.99,
+          "items_sold": 2,
+          "orders": 2
+        },
+        {
+          "category": "diapers_and_hygiene",
+          "revenue": 134.9,
+          "items_sold": 1,
+          "orders": 1
+        },
+        {
+          "category": "electronics",
+          "revenue": 107.99,
+          "items_sold": 1,
+          "orders": 1
+        },
+        {
+          "category": "food",
+          "revenue": 79.9,
+          "items_sold": 1,
+          "orders": 1
+        },
+        {
+          "category": "Unknown",
+          "revenue": 65.89,
+          "items_sold": 2,
+          "orders": 2
+        },
+        {
+          "category": "fashio_female_clothing",
+          "revenue": 54.9,
+          "items_sold": 1,
+          "orders": 1
+        },
+        {
+          "category": "fashion_shoes",
+          "revenue": 29.99,
+          "items_sold": 1,
+          "orders": 1
+        },
+        {
+          "category": "fashion_male_clothing",
+          "revenue": 24.9,
+          "items_sold": 1,
+          "orders": 1
+        }
+      ],
+      "top_states": [
+        {
+          "state": "SP",
+          "revenue": 12046.03
+        },
+        {
+          "state": "RJ",
+          "revenue": 8217.28
+        },
+        {
+          "state": "MG",
+          "revenue": 4274.95
+        },
+        {
+          "state": "RS",
+          "revenue": 2523.55
+        },
+        {
+          "state": "SC",
+          "revenue": 2238.06
+        },
+        {
+          "state": "PR",
+          "revenue": 2015.51
+        },
+        {
+          "state": "CE",
+          "revenue": 1649.68
+        },
+        {
+          "state": "PE",
+          "revenue": 1249.6
+        },
+        {
+          "state": "PA",
+          "revenue": 1087.6
+        },
+        {
+          "state": "DF",
+          "revenue": 1043.77
+        }
+      ],
+      "customer_metrics": {
+        "delivered_customers": 264,
+        "repeat_customers": 3,
+        "repeat_rate": 1.1363636363636365
+      },
+      "segments": [
+        {
+          "segment": "Recent first-time",
+          "customers": 260,
+          "revenue": 39478.76,
+          "avg_recency_days": 78.20384615
+        },
+        {
+          "segment": "Active repeat",
+          "customers": 2,
+          "revenue": 277.46,
+          "avg_recency_days": 76.5
+        },
+        {
+          "segment": "High-value active repeat",
+          "customers": 1,
+          "revenue": 579.79,
+          "avg_recency_days": 77.0
+        },
+        {
+          "segment": "One-time / older",
+          "customers": 1,
+          "revenue": 134.97,
+          "avg_recency_days": 100.0
+        }
+      ],
+      "cohort": {
+        "month": [
+          "2016-09",
+          "2016-10",
+          "2016-12"
+        ],
+        "age": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "rates": [
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.4,
+            0.0,
+            0.0,
+            0.4,
+            0.0,
+            0.4,
+            0.0
+          ],
+          [
+            100.0,
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "operations": {
+        "valid_deliveries": 267,
+        "average_delivery_days": 19.711610486891384,
+        "on_time_rate": 98.87640449438202,
+        "average_review_score": 3.542944785276074,
+        "reviews": [
+          {
+            "score": 1,
+            "review_count": 89
+          },
+          {
+            "score": 2,
+            "review_count": 8
+          },
+          {
+            "score": 3,
+            "review_count": 22
+          },
+          {
+            "score": 4,
+            "review_count": 51
+          },
+          {
+            "score": 5,
+            "review_count": 156
+          }
+        ],
+        "statuses": [
+          {
+            "status": "delivered",
+            "orders": 267
+          },
+          {
+            "status": "canceled",
+            "orders": 26
+          },
+          {
+            "status": "invoiced",
+            "orders": 18
+          },
+          {
+            "status": "shipped",
+            "orders": 9
+          },
+          {
+            "status": "unavailable",
+            "orders": 7
+          },
+          {
+            "status": "processing",
+            "orders": 2
+          }
+        ],
+        "delivery_by_state": [
+          {
+            "state": "SP",
+            "delivered_orders": 95,
+            "avg_days": 18.88421053,
+            "on_time_rate": 96.84210526
+          },
+          {
+            "state": "RJ",
+            "delivered_orders": 40,
+            "avg_days": 19.2,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "MG",
+            "delivered_orders": 35,
+            "avg_days": 19.91428571,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "PR",
+            "delivered_orders": 20,
+            "avg_days": 16.6,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "RS",
+            "delivered_orders": 17,
+            "avg_days": 19.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "SC",
+            "delivered_orders": 9,
+            "avg_days": 18.44444444,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "GO",
+            "delivered_orders": 7,
+            "avg_days": 14.28571429,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "CE",
+            "delivered_orders": 6,
+            "avg_days": 27.33333333,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "DF",
+            "delivered_orders": 6,
+            "avg_days": 23.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "PE",
+            "delivered_orders": 6,
+            "avg_days": 18.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "MA",
+            "delivered_orders": 4,
+            "avg_days": 28.25,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "PA",
+            "delivered_orders": 4,
+            "avg_days": 27.5,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "RN",
+            "delivered_orders": 4,
+            "avg_days": 27.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "BA",
+            "delivered_orders": 3,
+            "avg_days": 21.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "ES",
+            "delivered_orders": 3,
+            "avg_days": 24.66666667,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "SE",
+            "delivered_orders": 3,
+            "avg_days": 30.66666667,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "AL",
+            "delivered_orders": 1,
+            "avg_days": 33.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "PI",
+            "delivered_orders": 1,
+            "avg_days": 27.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "PB",
+            "delivered_orders": 1,
+            "avg_days": 37.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "MT",
+            "delivered_orders": 1,
+            "avg_days": 7.0,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "RR",
+            "delivered_orders": 1,
+            "avg_days": 9.0,
+            "on_time_rate": 100.0
+          }
+        ]
+      }
+    },
+    "2017": {
+      "kpi": {
+        "total_revenue": 5962902.01,
+        "total_orders": 45101,
+        "unique_customers": 43713,
+        "delivered_orders": 43428,
+        "average_order_value": 137.31,
+        "delivery_completion_rate": 96.29
+      },
+      "trend": [
+        {
+          "period": "2017-01",
+          "revenue": 111798.36
+        },
+        {
+          "period": "2017-02",
+          "revenue": 234223.4
+        },
+        {
+          "period": "2017-03",
+          "revenue": 359198.85
+        },
+        {
+          "period": "2017-04",
+          "revenue": 340669.68
+        },
+        {
+          "period": "2017-05",
+          "revenue": 489338.25
+        },
+        {
+          "period": "2017-06",
+          "revenue": 421923.37
+        },
+        {
+          "period": "2017-07",
+          "revenue": 481604.52
+        },
+        {
+          "period": "2017-08",
+          "revenue": 554699.7
+        },
+        {
+          "period": "2017-09",
+          "revenue": 607399.67
+        },
+        {
+          "period": "2017-10",
+          "revenue": 648247.65
+        },
+        {
+          "period": "2017-11",
+          "revenue": 987765.37
+        },
+        {
+          "period": "2017-12",
+          "revenue": 726033.19
+        }
+      ],
+      "categories": [
+        {
+          "category": "bed_bath_table",
+          "revenue": 490596.92,
+          "items_sold": 5135,
+          "orders": 4423
+        },
+        {
+          "category": "watches_gifts",
+          "revenue": 475610.71,
+          "items_sold": 2227,
+          "orders": 2073
+        },
+        {
+          "category": "health_beauty",
+          "revenue": 473833.0,
+          "items_sold": 3581,
+          "orders": 3305
+        },
+        {
+          "category": "sports_leisure",
+          "revenue": 435674.14,
+          "items_sold": 3978,
+          "orders": 3540
+        },
+        {
+          "category": "computers_accessories",
+          "revenue": 391786.29,
+          "items_sold": 3010,
+          "orders": 2546
+        },
+        {
+          "category": "cool_stuff",
+          "revenue": 381414.3,
+          "items_sold": 2264,
+          "orders": 2161
+        },
+        {
+          "category": "furniture_decor",
+          "revenue": 324587.6,
+          "items_sold": 4044,
+          "orders": 3111
+        },
+        {
+          "category": "toys",
+          "revenue": 299056.71,
+          "items_sold": 2552,
+          "orders": 2404
+        },
+        {
+          "category": "garden_tools",
+          "revenue": 256949.2,
+          "items_sold": 2414,
+          "orders": 1934
+        },
+        {
+          "category": "auto",
+          "revenue": 234550.09,
+          "items_sold": 1552,
+          "orders": 1383
+        },
+        {
+          "category": "housewares",
+          "revenue": 222518.16,
+          "items_sold": 2814,
+          "orders": 2383
+        },
+        {
+          "category": "perfumery",
+          "revenue": 210943.55,
+          "items_sold": 1705,
+          "orders": 1602
+        },
+        {
+          "category": "computers",
+          "revenue": 156280.8,
+          "items_sold": 127,
+          "orders": 121
+        },
+        {
+          "category": "baby",
+          "revenue": 148434.88,
+          "items_sold": 1240,
+          "orders": 1173
+        },
+        {
+          "category": "telephony",
+          "revenue": 135508.26,
+          "items_sold": 2129,
+          "orders": 1969
+        },
+        {
+          "category": "office_furniture",
+          "revenue": 126275.08,
+          "items_sold": 792,
+          "orders": 612
+        },
+        {
+          "category": "Unknown",
+          "revenue": 100066.8,
+          "items_sold": 875,
+          "orders": 785
+        },
+        {
+          "category": "small_appliances",
+          "revenue": 96841.18,
+          "items_sold": 310,
+          "orders": 295
+        },
+        {
+          "category": "stationery",
+          "revenue": 91472.94,
+          "items_sold": 965,
+          "orders": 897
+        },
+        {
+          "category": "pet_shop",
+          "revenue": 84156.32,
+          "items_sold": 774,
+          "orders": 682
+        },
+        {
+          "category": "consoles_games",
+          "revenue": 82886.93,
+          "items_sold": 680,
+          "orders": 640
+        },
+        {
+          "category": "fashion_bags_accessories",
+          "revenue": 79352.76,
+          "items_sold": 1108,
+          "orders": 992
+        },
+        {
+          "category": "musical_instruments",
+          "revenue": 78488.46,
+          "items_sold": 258,
+          "orders": 241
+        },
+        {
+          "category": "luggage_accessories",
+          "revenue": 75088.7,
+          "items_sold": 590,
+          "orders": 556
+        },
+        {
+          "category": "electronics",
+          "revenue": 55200.34,
+          "items_sold": 891,
+          "orders": 810
+        },
+        {
+          "category": "home_confort",
+          "revenue": 37270.8,
+          "items_sold": 275,
+          "orders": 246
+        },
+        {
+          "category": "furniture_living_room",
+          "revenue": 33883.44,
+          "items_sold": 256,
+          "orders": 203
+        },
+        {
+          "category": "agro_industry_and_commerce",
+          "revenue": 29179.2,
+          "items_sold": 61,
+          "orders": 48
+        },
+        {
+          "category": "fixed_telephony",
+          "revenue": 27604.94,
+          "items_sold": 150,
+          "orders": 122
+        },
+        {
+          "category": "air_conditioning",
+          "revenue": 27269.21,
+          "items_sold": 126,
+          "orders": 110
+        },
+        {
+          "category": "home_construction",
+          "revenue": 23742.45,
+          "items_sold": 142,
+          "orders": 110
+        },
+        {
+          "category": "home_appliances",
+          "revenue": 23071.73,
+          "items_sold": 235,
+          "orders": 232
+        },
+        {
+          "category": "home_appliances_2",
+          "revenue": 21051.09,
+          "items_sold": 83,
+          "orders": 82
+        },
+        {
+          "category": "market_place",
+          "revenue": 19314.91,
+          "items_sold": 187,
+          "orders": 174
+        },
+        {
+          "category": "construction_tools_construction",
+          "revenue": 19221.88,
+          "items_sold": 129,
+          "orders": 100
+        },
+        {
+          "category": "kitchen_dining_laundry_garden_furniture",
+          "revenue": 18522.15,
+          "items_sold": 119,
+          "orders": 105
+        },
+        {
+          "category": "books_general_interest",
+          "revenue": 18446.0,
+          "items_sold": 229,
+          "orders": 214
+        },
+        {
+          "category": "audio",
+          "revenue": 17452.67,
+          "items_sold": 165,
+          "orders": 159
+        },
+        {
+          "category": "fashion_shoes",
+          "revenue": 14674.5,
+          "items_sold": 186,
+          "orders": 167
+        },
+        {
+          "category": "art",
+          "revenue": 8981.34,
+          "items_sold": 32,
+          "orders": 32
+        },
+        {
+          "category": "costruction_tools_garden",
+          "revenue": 8731.89,
+          "items_sold": 76,
+          "orders": 62
+        },
+        {
+          "category": "industry_commerce_and_business",
+          "revenue": 8656.67,
+          "items_sold": 34,
+          "orders": 34
+        },
+        {
+          "category": "food",
+          "revenue": 8346.38,
+          "items_sold": 119,
+          "orders": 102
+        },
+        {
+          "category": "furniture_bedroom",
+          "revenue": 8238.63,
+          "items_sold": 41,
+          "orders": 37
+        },
+        {
+          "category": "fashion_male_clothing",
+          "revenue": 8125.56,
+          "items_sold": 98,
+          "orders": 81
+        },
+        {
+          "category": "construction_tools_safety",
+          "revenue": 7846.9,
+          "items_sold": 40,
+          "orders": 34
+        },
+        {
+          "category": "food_drink",
+          "revenue": 7286.94,
+          "items_sold": 124,
+          "orders": 104
+        },
+        {
+          "category": "fashion_underwear_beach",
+          "revenue": 6896.85,
+          "items_sold": 85,
+          "orders": 80
+        },
+        {
+          "category": "tablets_printing_image",
+          "revenue": 6260.45,
+          "items_sold": 61,
+          "orders": 59
+        },
+        {
+          "category": "books_technical",
+          "revenue": 5762.22,
+          "items_sold": 44,
+          "orders": 43
+        },
+        {
+          "category": "drinks",
+          "revenue": 4646.65,
+          "items_sold": 82,
+          "orders": 70
+        },
+        {
+          "category": "signaling_and_security",
+          "revenue": 4248.81,
+          "items_sold": 44,
+          "orders": 33
+        },
+        {
+          "category": "costruction_tools_tools",
+          "revenue": 4087.29,
+          "items_sold": 22,
+          "orders": 21
+        },
+        {
+          "category": "construction_tools_lights",
+          "revenue": 4053.48,
+          "items_sold": 18,
+          "orders": 17
+        },
+        {
+          "category": "dvds_blu_ray",
+          "revenue": 3409.88,
+          "items_sold": 36,
+          "orders": 34
+        },
+        {
+          "category": "christmas_supplies",
+          "revenue": 2826.94,
+          "items_sold": 61,
+          "orders": 48
+        },
+        {
+          "category": "furniture_mattress_and_upholstery",
+          "revenue": 2548.28,
+          "items_sold": 18,
+          "orders": 18
+        },
+        {
+          "category": "fashio_female_clothing",
+          "revenue": 1963.38,
+          "items_sold": 28,
+          "orders": 27
+        },
+        {
+          "category": "party_supplies",
+          "revenue": 1843.4,
+          "items_sold": 10,
+          "orders": 9
+        },
+        {
+          "category": "fashion_sport",
+          "revenue": 1725.02,
+          "items_sold": 24,
+          "orders": 21
+        },
+        {
+          "category": "music",
+          "revenue": 1558.39,
+          "items_sold": 11,
+          "orders": 11
+        },
+        {
+          "category": "la_cuisine",
+          "revenue": 1273.99,
+          "items_sold": 10,
+          "orders": 10
+        },
+        {
+          "category": "books_imported",
+          "revenue": 947.99,
+          "items_sold": 14,
+          "orders": 11
+        },
+        {
+          "category": "small_appliances_home_oven_and_coffee",
+          "revenue": 734.79,
+          "items_sold": 3,
+          "orders": 3
+        },
+        {
+          "category": "cine_photo",
+          "revenue": 695.0,
+          "items_sold": 8,
+          "orders": 8
+        },
+        {
+          "category": "cds_dvds_musicals",
+          "revenue": 665.0,
+          "items_sold": 13,
+          "orders": 11
+        },
+        {
+          "category": "home_comfort_2",
+          "revenue": 609.18,
+          "items_sold": 20,
+          "orders": 17
+        },
+        {
+          "category": "pc_gamer",
+          "revenue": 519.96,
+          "items_sold": 4,
+          "orders": 4
+        },
+        {
+          "category": "fashion_childrens_clothes",
+          "revenue": 349.98,
+          "items_sold": 4,
+          "orders": 4
+        },
+        {
+          "category": "security_and_services",
+          "revenue": 283.29,
+          "items_sold": 2,
+          "orders": 2
+        },
+        {
+          "category": "flowers",
+          "revenue": 270.5,
+          "items_sold": 8,
+          "orders": 8
+        },
+        {
+          "category": "arts_and_craftmanship",
+          "revenue": 151.89,
+          "items_sold": 2,
+          "orders": 2
+        },
+        {
+          "category": "diapers_and_hygiene",
+          "revenue": 76.0,
+          "items_sold": 2,
+          "orders": 1
+        }
+      ],
+      "top_states": [
+        {
+          "state": "SP",
+          "revenue": 2136258.96
+        },
+        {
+          "state": "RJ",
+          "revenue": 876499.71
+        },
+        {
+          "state": "MG",
+          "revenue": 708034.68
+        },
+        {
+          "state": "RS",
+          "revenue": 350792.78
+        },
+        {
+          "state": "PR",
+          "revenue": 287424.81
+        },
+        {
+          "state": "BA",
+          "revenue": 227453.44
+        },
+        {
+          "state": "SC",
+          "revenue": 223249.33
+        },
+        {
+          "state": "GO",
+          "revenue": 133801.01
+        },
+        {
+          "state": "DF",
+          "revenue": 131169.7
+        },
+        {
+          "state": "PE",
+          "revenue": 116445.99
+        }
+      ],
+      "customer_metrics": {
+        "delivered_customers": 42136,
+        "repeat_customers": 1170,
+        "repeat_rate": 2.7767229922156824
+      },
+      "segments": [
+        {
+          "segment": "One-time / older",
+          "customers": 24775,
+          "revenue": 3442935.09,
+          "avg_recency_days": 199.78300706
+        },
+        {
+          "segment": "Recent first-time",
+          "customers": 16191,
+          "revenue": 2220905.78,
+          "avg_recency_days": 43.15125687
+        },
+        {
+          "segment": "Returning / older",
+          "customers": 660,
+          "revenue": 167928.48,
+          "avg_recency_days": 186.27121212
+        },
+        {
+          "segment": "High-value active repeat",
+          "customers": 297,
+          "revenue": 110385.41,
+          "avg_recency_days": 42.77104377
+        },
+        {
+          "segment": "Active repeat",
+          "customers": 213,
+          "revenue": 20747.25,
+          "avg_recency_days": 45.42723005
+        }
+      ],
+      "cohort": {
+        "month": [
+          "2017-01",
+          "2017-02",
+          "2017-03",
+          "2017-04",
+          "2017-05",
+          "2017-06",
+          "2017-07",
+          "2017-08",
+          "2017-09",
+          "2017-10",
+          "2017-11",
+          "2017-12"
+        ],
+        "age": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "rates": [
+          [
+            100.0,
+            0.3,
+            0.3,
+            0.1,
+            0.4,
+            0.1,
+            0.4,
+            0.1,
+            0.1,
+            0.0,
+            0.4,
+            0.1,
+            0.7
+          ],
+          [
+            100.0,
+            0.2,
+            0.3,
+            0.1,
+            0.4,
+            0.1,
+            0.2,
+            0.2,
+            0.1,
+            0.2,
+            0.1,
+            0.3,
+            0.1
+          ],
+          [
+            100.0,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.2,
+            0.2,
+            0.3,
+            0.3,
+            0.1,
+            0.4,
+            0.1,
+            0.2
+          ],
+          [
+            100.0,
+            0.6,
+            0.2,
+            0.2,
+            0.3,
+            0.3,
+            0.4,
+            0.3,
+            0.3,
+            0.2,
+            0.3,
+            0.1,
+            0.0
+          ],
+          [
+            100.0,
+            0.5,
+            0.5,
+            0.3,
+            0.3,
+            0.3,
+            0.4,
+            0.1,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.2
+          ],
+          [
+            100.0,
+            0.5,
+            0.4,
+            0.4,
+            0.3,
+            0.4,
+            0.4,
+            0.2,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.2
+          ],
+          [
+            100.0,
+            0.5,
+            0.3,
+            0.2,
+            0.3,
+            0.2,
+            0.3,
+            0.1,
+            0.2,
+            0.3,
+            0.2,
+            0.3,
+            0.1
+          ],
+          [
+            100.0,
+            0.7,
+            0.3,
+            0.3,
+            0.3,
+            0.5,
+            0.3,
+            0.3,
+            0.1,
+            0.1,
+            0.2,
+            0.2,
+            null
+          ],
+          [
+            100.0,
+            0.7,
+            0.5,
+            0.3,
+            0.4,
+            0.2,
+            0.2,
+            0.2,
+            0.3,
+            0.2,
+            0.2,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.7,
+            0.3,
+            0.1,
+            0.2,
+            0.2,
+            0.2,
+            0.4,
+            0.3,
+            0.2,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.6,
+            0.4,
+            0.2,
+            0.2,
+            0.2,
+            0.1,
+            0.2,
+            0.1,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.2,
+            0.3,
+            0.3,
+            0.3,
+            0.2,
+            0.2,
+            0.0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      },
+      "operations": {
+        "valid_deliveries": 43426,
+        "average_delivery_days": 12.97904481186386,
+        "on_time_rate": 94.35131027495049,
+        "average_review_score": 4.087270224669212,
+        "reviews": [
+          {
+            "score": 1,
+            "review_count": 5049
+          },
+          {
+            "score": 2,
+            "review_count": 1466
+          },
+          {
+            "score": 3,
+            "review_count": 3815
+          },
+          {
+            "score": 4,
+            "review_count": 8889
+          },
+          {
+            "score": 5,
+            "review_count": 25825
+          }
+        ],
+        "statuses": [
+          {
+            "status": "delivered",
+            "orders": 43428
+          },
+          {
+            "status": "shipped",
+            "orders": 530
+          },
+          {
+            "status": "unavailable",
+            "orders": 457
+          },
+          {
+            "status": "canceled",
+            "orders": 265
+          },
+          {
+            "status": "processing",
+            "orders": 240
+          },
+          {
+            "status": "invoiced",
+            "orders": 175
+          },
+          {
+            "status": "created",
+            "orders": 4
+          },
+          {
+            "status": "approved",
+            "orders": 2
+          }
+        ],
+        "delivery_by_state": [
+          {
+            "state": "SP",
+            "delivered_orders": 17070,
+            "avg_days": 9.3049795,
+            "on_time_rate": 96.19214997
+          },
+          {
+            "state": "RJ",
+            "delivered_orders": 5968,
+            "avg_days": 14.73726542,
+            "on_time_rate": 89.54423592
+          },
+          {
+            "state": "MG",
+            "delivered_orders": 5240,
+            "avg_days": 12.07652672,
+            "on_time_rate": 97.27099237
+          },
+          {
+            "state": "RS",
+            "delivered_orders": 2590,
+            "avg_days": 15.23359073,
+            "on_time_rate": 95.01930502
+          },
+          {
+            "state": "PR",
+            "delivered_orders": 2192,
+            "avg_days": 12.40191606,
+            "on_time_rate": 96.80656934
+          },
+          {
+            "state": "SC",
+            "delivered_orders": 1653,
+            "avg_days": 15.32667877,
+            "on_time_rate": 92.4984876
+          },
+          {
+            "state": "BA",
+            "delivered_orders": 1527,
+            "avg_days": 19.50098232,
+            "on_time_rate": 89.98035363
+          },
+          {
+            "state": "ES",
+            "delivered_orders": 945,
+            "avg_days": 15.21481481,
+            "on_time_rate": 92.59259259
+          },
+          {
+            "state": "GO",
+            "delivered_orders": 917,
+            "avg_days": 16.05888768,
+            "on_time_rate": 94.7655398
+          },
+          {
+            "state": "DF",
+            "delivered_orders": 881,
+            "avg_days": 13.54597049,
+            "on_time_rate": 95.68671964
+          },
+          {
+            "state": "PE",
+            "delivered_orders": 735,
+            "avg_days": 19.54693878,
+            "on_time_rate": 90.74829932
+          },
+          {
+            "state": "CE",
+            "delivered_orders": 640,
+            "avg_days": 20.3359375,
+            "on_time_rate": 91.40625
+          },
+          {
+            "state": "PA",
+            "delivered_orders": 489,
+            "avg_days": 22.13496933,
+            "on_time_rate": 93.6605317
+          },
+          {
+            "state": "MT",
+            "delivered_orders": 409,
+            "avg_days": 18.43031785,
+            "on_time_rate": 93.88753056
+          },
+          {
+            "state": "MA",
+            "delivered_orders": 367,
+            "avg_days": 21.63215259,
+            "on_time_rate": 84.74114441
+          },
+          {
+            "state": "MS",
+            "delivered_orders": 290,
+            "avg_days": 14.67586207,
+            "on_time_rate": 96.89655172
+          },
+          {
+            "state": "PB",
+            "delivered_orders": 247,
+            "avg_days": 21.97975709,
+            "on_time_rate": 87.85425101
+          },
+          {
+            "state": "RN",
+            "delivered_orders": 229,
+            "avg_days": 20.16157205,
+            "on_time_rate": 89.95633188
+          },
+          {
+            "state": "PI",
+            "delivered_orders": 217,
+            "avg_days": 19.56682028,
+            "on_time_rate": 89.40092166
+          },
+          {
+            "state": "AL",
+            "delivered_orders": 198,
+            "avg_days": 25.37373737,
+            "on_time_rate": 79.29292929
+          },
+          {
+            "state": "SE",
+            "delivered_orders": 186,
+            "avg_days": 23.93010753,
+            "on_time_rate": 85.48387097
+          },
+          {
+            "state": "RO",
+            "delivered_orders": 134,
+            "avg_days": 18.57462687,
+            "on_time_rate": 97.76119403
+          },
+          {
+            "state": "TO",
+            "delivered_orders": 130,
+            "avg_days": 16.98461538,
+            "on_time_rate": 96.15384615
+          },
+          {
+            "state": "AM",
+            "delivered_orders": 73,
+            "avg_days": 25.60273973,
+            "on_time_rate": 98.63013699
+          },
+          {
+            "state": "AC",
+            "delivered_orders": 53,
+            "avg_days": 20.96226415,
+            "on_time_rate": 96.22641509
+          },
+          {
+            "state": "AP",
+            "delivered_orders": 28,
+            "avg_days": 28.85714286,
+            "on_time_rate": 92.85714286
+          },
+          {
+            "state": "RR",
+            "delivered_orders": 18,
+            "avg_days": 32.05555556,
+            "on_time_rate": 83.33333333
+          }
+        ]
+      }
+    },
+    "2018": {
+      "kpi": {
+        "total_revenue": 7218125.12,
+        "total_orders": 54011,
+        "unique_customers": 52749,
+        "delivered_orders": 52783,
+        "average_order_value": 136.75,
+        "delivery_completion_rate": 97.73
+      },
+      "trend": [
+        {
+          "period": "2018-01",
+          "revenue": 924645.0
+        },
+        {
+          "period": "2018-02",
+          "revenue": 826437.13
+        },
+        {
+          "period": "2018-03",
+          "revenue": 953356.25
+        },
+        {
+          "period": "2018-04",
+          "revenue": 973534.09
+        },
+        {
+          "period": "2018-05",
+          "revenue": 977544.69
+        },
+        {
+          "period": "2018-06",
+          "revenue": 856077.86
+        },
+        {
+          "period": "2018-07",
+          "revenue": 867953.46
+        },
+        {
+          "period": "2018-08",
+          "revenue": 838576.64
+        }
+      ],
+      "categories": [
+        {
+          "category": "health_beauty",
+          "revenue": 755724.5,
+          "items_sold": 5841,
+          "orders": 5305
+        },
+        {
+          "category": "watches_gifts",
+          "revenue": 687855.2,
+          "items_sold": 3628,
+          "orders": 3418
+        },
+        {
+          "category": "bed_bath_table",
+          "revenue": 532358.85,
+          "items_sold": 5810,
+          "orders": 4844
+        },
+        {
+          "category": "sports_leisure",
+          "revenue": 517166.26,
+          "items_sold": 4436,
+          "orders": 3973
+        },
+        {
+          "category": "computers_accessories",
+          "revenue": 496269.3,
+          "items_sold": 4622,
+          "orders": 3972
+        },
+        {
+          "category": "housewares",
+          "revenue": 391823.46,
+          "items_sold": 3969,
+          "orders": 3351
+        },
+        {
+          "category": "furniture_decor",
+          "revenue": 381649.57,
+          "items_sold": 4051,
+          "orders": 3147
+        },
+        {
+          "category": "auto",
+          "revenue": 343288.3,
+          "items_sold": 2580,
+          "orders": 2419
+        },
+        {
+          "category": "baby",
+          "revenue": 250615.79,
+          "items_sold": 1731,
+          "orders": 1627
+        },
+        {
+          "category": "cool_stuff",
+          "revenue": 227743.7,
+          "items_sold": 1447,
+          "orders": 1391
+        },
+        {
+          "category": "garden_tools",
+          "revenue": 212186.2,
+          "items_sold": 1849,
+          "orders": 1509
+        },
+        {
+          "category": "perfumery",
+          "revenue": 174372.0,
+          "items_sold": 1606,
+          "orders": 1458
+        },
+        {
+          "category": "telephony",
+          "revenue": 174123.68,
+          "items_sold": 2293,
+          "orders": 2117
+        },
+        {
+          "category": "toys",
+          "revenue": 168123.27,
+          "items_sold": 1454,
+          "orders": 1378
+        },
+        {
+          "category": "office_furniture",
+          "revenue": 140578.35,
+          "items_sold": 870,
+          "orders": 636
+        },
+        {
+          "category": "stationery",
+          "revenue": 132315.75,
+          "items_sold": 1501,
+          "orders": 1367
+        },
+        {
+          "category": "pet_shop",
+          "revenue": 126849.64,
+          "items_sold": 1146,
+          "orders": 1002
+        },
+        {
+          "category": "construction_tools_construction",
+          "revenue": 122886.61,
+          "items_sold": 787,
+          "orders": 636
+        },
+        {
+          "category": "musical_instruments",
+          "revenue": 105827.28,
+          "items_sold": 393,
+          "orders": 370
+        },
+        {
+          "category": "electronics",
+          "revenue": 99735.6,
+          "items_sold": 1837,
+          "orders": 1706
+        },
+        {
+          "category": "home_appliances_2",
+          "revenue": 86902.86,
+          "items_sold": 148,
+          "orders": 145
+        },
+        {
+          "category": "small_appliances",
+          "revenue": 85912.94,
+          "items_sold": 348,
+          "orders": 314
+        },
+        {
+          "category": "Unknown",
+          "revenue": 70593.94,
+          "items_sold": 660,
+          "orders": 605
+        },
+        {
+          "category": "fashion_bags_accessories",
+          "revenue": 69592.43,
+          "items_sold": 868,
+          "orders": 820
+        },
+        {
+          "category": "luggage_accessories",
+          "revenue": 63612.93,
+          "items_sold": 487,
+          "orders": 463
+        },
+        {
+          "category": "computers",
+          "revenue": 62403.34,
+          "items_sold": 72,
+          "orders": 56
+        },
+        {
+          "category": "consoles_games",
+          "revenue": 61497.08,
+          "items_sold": 402,
+          "orders": 371
+        },
+        {
+          "category": "home_construction",
+          "revenue": 57665.12,
+          "items_sold": 454,
+          "orders": 373
+        },
+        {
+          "category": "home_appliances",
+          "revenue": 55760.75,
+          "items_sold": 519,
+          "orders": 515
+        },
+        {
+          "category": "small_appliances_home_oven_and_coffee",
+          "revenue": 45854.77,
+          "items_sold": 70,
+          "orders": 69
+        },
+        {
+          "category": "agro_industry_and_commerce",
+          "revenue": 41386.9,
+          "items_sold": 145,
+          "orders": 129
+        },
+        {
+          "category": "construction_tools_lights",
+          "revenue": 35903.52,
+          "items_sold": 283,
+          "orders": 225
+        },
+        {
+          "category": "furniture_living_room",
+          "revenue": 33467.26,
+          "items_sold": 239,
+          "orders": 211
+        },
+        {
+          "category": "audio",
+          "revenue": 32960.94,
+          "items_sold": 195,
+          "orders": 187
+        },
+        {
+          "category": "construction_tools_safety",
+          "revenue": 30926.32,
+          "items_sold": 143,
+          "orders": 125
+        },
+        {
+          "category": "industry_commerce_and_business",
+          "revenue": 29482.54,
+          "items_sold": 227,
+          "orders": 195
+        },
+        {
+          "category": "kitchen_dining_laundry_garden_furniture",
+          "revenue": 27009.83,
+          "items_sold": 155,
+          "orders": 136
+        },
+        {
+          "category": "fixed_telephony",
+          "revenue": 27005.39,
+          "items_sold": 100,
+          "orders": 85
+        },
+        {
+          "category": "books_general_interest",
+          "revenue": 26856.15,
+          "items_sold": 308,
+          "orders": 282
+        },
+        {
+          "category": "air_conditioning",
+          "revenue": 24705.06,
+          "items_sold": 155,
+          "orders": 132
+        },
+        {
+          "category": "home_confort",
+          "revenue": 20737.65,
+          "items_sold": 154,
+          "orders": 146
+        },
+        {
+          "category": "food",
+          "revenue": 20304.87,
+          "items_sold": 379,
+          "orders": 338
+        },
+        {
+          "category": "signaling_and_security",
+          "revenue": 17066.24,
+          "items_sold": 153,
+          "orders": 105
+        },
+        {
+          "category": "drinks",
+          "revenue": 16883.19,
+          "items_sold": 279,
+          "orders": 217
+        },
+        {
+          "category": "costruction_tools_garden",
+          "revenue": 16364.39,
+          "items_sold": 156,
+          "orders": 128
+        },
+        {
+          "category": "art",
+          "revenue": 14675.96,
+          "items_sold": 165,
+          "orders": 163
+        },
+        {
+          "category": "books_technical",
+          "revenue": 12940.01,
+          "items_sold": 219,
+          "orders": 213
+        },
+        {
+          "category": "costruction_tools_tools",
+          "revenue": 11816.66,
+          "items_sold": 81,
+          "orders": 76
+        },
+        {
+          "category": "furniture_bedroom",
+          "revenue": 10813.17,
+          "items_sold": 62,
+          "orders": 53
+        },
+        {
+          "category": "fashion_shoes",
+          "revenue": 8296.97,
+          "items_sold": 70,
+          "orders": 67
+        },
+        {
+          "category": "food_drink",
+          "revenue": 7655.94,
+          "items_sold": 145,
+          "orders": 117
+        },
+        {
+          "category": "market_place",
+          "revenue": 7565.57,
+          "items_sold": 107,
+          "orders": 95
+        },
+        {
+          "category": "cine_photo",
+          "revenue": 5979.47,
+          "items_sold": 62,
+          "orders": 55
+        },
+        {
+          "category": "christmas_supplies",
+          "revenue": 5910.9,
+          "items_sold": 89,
+          "orders": 77
+        },
+        {
+          "category": "music",
+          "revenue": 4475.96,
+          "items_sold": 27,
+          "orders": 27
+        },
+        {
+          "category": "portateis_cozinha_e_preparadores_de_alimentos",
+          "revenue": 3933.63,
+          "items_sold": 14,
+          "orders": 13
+        },
+        {
+          "category": "books_imported",
+          "revenue": 3470.87,
+          "items_sold": 43,
+          "orders": 39
+        },
+        {
+          "category": "party_supplies",
+          "revenue": 2621.79,
+          "items_sold": 32,
+          "orders": 29
+        },
+        {
+          "category": "fashion_underwear_beach",
+          "revenue": 2409.1,
+          "items_sold": 42,
+          "orders": 37
+        },
+        {
+          "category": "fashion_male_clothing",
+          "revenue": 2301.87,
+          "items_sold": 26,
+          "orders": 24
+        },
+        {
+          "category": "furniture_mattress_and_upholstery",
+          "revenue": 1775.1,
+          "items_sold": 19,
+          "orders": 19
+        },
+        {
+          "category": "arts_and_craftmanship",
+          "revenue": 1662.12,
+          "items_sold": 22,
+          "orders": 21
+        },
+        {
+          "category": "diapers_and_hygiene",
+          "revenue": 1289.89,
+          "items_sold": 34,
+          "orders": 23
+        },
+        {
+          "category": "tablets_printing_image",
+          "revenue": 1267.96,
+          "items_sold": 22,
+          "orders": 20
+        },
+        {
+          "category": "dvds_blu_ray",
+          "revenue": 1132.71,
+          "items_sold": 25,
+          "orders": 22
+        },
+        {
+          "category": "flowers",
+          "revenue": 839.54,
+          "items_sold": 25,
+          "orders": 21
+        },
+        {
+          "category": "pc_gamer",
+          "revenue": 786.99,
+          "items_sold": 4,
+          "orders": 3
+        },
+        {
+          "category": "la_cuisine",
+          "revenue": 781.0,
+          "items_sold": 4,
+          "orders": 3
+        },
+        {
+          "category": "fashio_female_clothing",
+          "revenue": 616.66,
+          "items_sold": 16,
+          "orders": 8
+        },
+        {
+          "category": "fashion_sport",
+          "revenue": 369.5,
+          "items_sold": 5,
+          "orders": 5
+        },
+        {
+          "category": "fashion_childrens_clothes",
+          "revenue": 169.97,
+          "items_sold": 3,
+          "orders": 3
+        },
+        {
+          "category": "home_comfort_2",
+          "revenue": 151.09,
+          "items_sold": 10,
+          "orders": 7
+        },
+        {
+          "category": "cds_dvds_musicals",
+          "revenue": 65.0,
+          "items_sold": 1,
+          "orders": 1
+        }
+      ],
+      "top_states": [
+        {
+          "state": "SP",
+          "revenue": 2919328.17
+        },
+        {
+          "state": "RJ",
+          "revenue": 874934.14
+        },
+        {
+          "state": "MG",
+          "revenue": 840172.2
+        },
+        {
+          "state": "PR",
+          "revenue": 376623.19
+        },
+        {
+          "state": "RS",
+          "revenue": 375581.14
+        },
+        {
+          "state": "SC",
+          "revenue": 281524.74
+        },
+        {
+          "state": "BA",
+          "revenue": 265885.82
+        },
+        {
+          "state": "DF",
+          "revenue": 164284.94
+        },
+        {
+          "state": "ES",
+          "revenue": 152031.09
+        },
+        {
+          "state": "GO",
+          "revenue": 148131.2
+        }
+      ],
+      "customer_metrics": {
+        "delivered_customers": 51612,
+        "repeat_customers": 1086,
+        "repeat_rate": 2.1041618228319
+      },
+      "segments": [
+        {
+          "segment": "One-time / older",
+          "customers": 32573,
+          "revenue": 4456787.72,
+          "avg_recency_days": 166.97368987
+        },
+        {
+          "segment": "Recent first-time",
+          "customers": 17953,
+          "revenue": 2477986.44,
+          "avg_recency_days": 45.25282683
+        },
+        {
+          "segment": "Returning / older",
+          "customers": 649,
+          "revenue": 167224.96,
+          "avg_recency_days": 162.5192604
+        },
+        {
+          "segment": "High-value active repeat",
+          "customers": 269,
+          "revenue": 100309.5,
+          "avg_recency_days": 45.24907063
+        },
+        {
+          "segment": "Active repeat",
+          "customers": 168,
+          "revenue": 15816.5,
+          "avg_recency_days": 44.66666667
+        }
+      ],
+      "cohort": {
+        "month": [
+          "2018-01",
+          "2018-02",
+          "2018-03",
+          "2018-04",
+          "2018-05",
+          "2018-06",
+          "2018-07",
+          "2018-08"
+        ],
+        "age": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "rates": [
+          [
+            100.0,
+            0.3,
+            0.4,
+            0.3,
+            0.3,
+            0.2,
+            0.2,
+            null
+          ],
+          [
+            100.0,
+            0.3,
+            0.4,
+            0.3,
+            0.3,
+            0.2,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.4,
+            0.3,
+            0.3,
+            0.1,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.6,
+            0.3,
+            0.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.5,
+            0.3,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            0.4,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            100.0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      },
+      "operations": {
+        "valid_deliveries": 52777,
+        "average_delivery_days": 12.063588305511871,
+        "on_time_rate": 92.27314928851584,
+        "average_review_score": 4.088999888587663,
+        "reviews": [
+          {
+            "score": 1,
+            "review_count": 6286
+          },
+          {
+            "score": 2,
+            "review_count": 1677
+          },
+          {
+            "score": 3,
+            "review_count": 4342
+          },
+          {
+            "score": 4,
+            "review_count": 10202
+          },
+          {
+            "score": 5,
+            "review_count": 31347
+          }
+        ],
+        "statuses": [
+          {
+            "status": "delivered",
+            "orders": 52783
+          },
+          {
+            "status": "shipped",
+            "orders": 568
+          },
+          {
+            "status": "canceled",
+            "orders": 334
+          },
+          {
+            "status": "unavailable",
+            "orders": 145
+          },
+          {
+            "status": "invoiced",
+            "orders": 121
+          },
+          {
+            "status": "processing",
+            "orders": 59
+          },
+          {
+            "status": "created",
+            "orders": 1
+          }
+        ],
+        "delivery_by_state": [
+          {
+            "state": "SP",
+            "delivered_orders": 23329,
+            "avg_days": 8.21685456,
+            "on_time_rate": 94.99764242
+          },
+          {
+            "state": "RJ",
+            "delivered_orders": 6342,
+            "avg_days": 15.68227688,
+            "on_time_rate": 86.26616209
+          },
+          {
+            "state": "MG",
+            "delivered_orders": 6079,
+            "avg_days": 11.78565554,
+            "on_time_rate": 93.81477217
+          },
+          {
+            "state": "RS",
+            "delivered_orders": 2737,
+            "avg_days": 15.23931312,
+            "on_time_rate": 92.83887468
+          },
+          {
+            "state": "PR",
+            "delivered_orders": 2711,
+            "avg_days": 11.52858724,
+            "on_time_rate": 95.24160826
+          },
+          {
+            "state": "SC",
+            "delivered_orders": 1884,
+            "avg_days": 14.51433121,
+            "on_time_rate": 91.1358811
+          },
+          {
+            "state": "BA",
+            "delivered_orders": 1726,
+            "avg_days": 19.0787949,
+            "on_time_rate": 85.9212051
+          },
+          {
+            "state": "DF",
+            "delivered_orders": 1193,
+            "avg_days": 12.37049455,
+            "on_time_rate": 93.29421626
+          },
+          {
+            "state": "ES",
+            "delivered_orders": 1047,
+            "avg_days": 16.15759312,
+            "on_time_rate": 86.24641834
+          },
+          {
+            "state": "GO",
+            "delivered_orders": 1033,
+            "avg_days": 15.0803485,
+            "on_time_rate": 92.25556631
+          },
+          {
+            "state": "PE",
+            "delivered_orders": 852,
+            "avg_days": 17.40492958,
+            "on_time_rate": 90.02347418
+          },
+          {
+            "state": "CE",
+            "delivered_orders": 633,
+            "avg_days": 22.01579779,
+            "on_time_rate": 80.88467615
+          },
+          {
+            "state": "MT",
+            "delivered_orders": 476,
+            "avg_days": 17.65966387,
+            "on_time_rate": 94.11764706
+          },
+          {
+            "state": "PA",
+            "delivered_orders": 453,
+            "avg_days": 25.40838852,
+            "on_time_rate": 83.44370861
+          },
+          {
+            "state": "MS",
+            "delivered_orders": 411,
+            "avg_days": 16.15815085,
+            "on_time_rate": 85.64476886
+          },
+          {
+            "state": "MA",
+            "delivered_orders": 346,
+            "avg_days": 21.30635838,
+            "on_time_rate": 80.05780347
+          },
+          {
+            "state": "PB",
+            "delivered_orders": 269,
+            "avg_days": 18.866171,
+            "on_time_rate": 91.07806691
+          },
+          {
+            "state": "PI",
+            "delivered_orders": 258,
+            "avg_days": 19.22093023,
+            "on_time_rate": 83.33333333
+          },
+          {
+            "state": "RN",
+            "delivered_orders": 241,
+            "avg_days": 18.2033195,
+            "on_time_rate": 91.28630705
+          },
+          {
+            "state": "AL",
+            "delivered_orders": 198,
+            "avg_days": 23.58585859,
+            "on_time_rate": 77.77777778
+          },
+          {
+            "state": "SE",
+            "delivered_orders": 146,
+            "avg_days": 18.13013699,
+            "on_time_rate": 83.56164384
+          },
+          {
+            "state": "TO",
+            "delivered_orders": 144,
+            "avg_days": 18.15277778,
+            "on_time_rate": 84.72222222
+          },
+          {
+            "state": "RO",
+            "delivered_orders": 109,
+            "avg_days": 20.1559633,
+            "on_time_rate": 96.33027523
+          },
+          {
+            "state": "AM",
+            "delivered_orders": 72,
+            "avg_days": 27.125,
+            "on_time_rate": 95.83333333
+          },
+          {
+            "state": "AP",
+            "delivered_orders": 39,
+            "avg_days": 25.97435897,
+            "on_time_rate": 100.0
+          },
+          {
+            "state": "AC",
+            "delivered_orders": 27,
+            "avg_days": 21.07407407,
+            "on_time_rate": 96.2962963
+          },
+          {
+            "state": "RR",
+            "delivered_orders": 22,
+            "avg_days": 28.04545455,
+            "on_time_rate": 90.90909091
+          }
+        ]
+      }
+    }
+  }
+}

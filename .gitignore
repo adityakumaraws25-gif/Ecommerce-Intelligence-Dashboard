@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.sql
+*.csv
+*.pbix
+*.xlsx
+.venv/
+venv/
+__pycache__/
+*.pyc
