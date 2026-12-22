@@ -2,6 +2,7 @@
 import json
 import math
 from pathlib import Path
+from filters import YEARS, MONTHS, STATES, combinations, scope_key
 
 DATA = Path(__file__).with_name("public_dashboard_data.json")
 TOP = {"schema_version", "source", "source_url", "data_license", "license_url",
@@ -32,16 +33,16 @@ def rows(items, label_keys, num_keys):
         if not all(isinstance(row[k], str) for k in label_keys):
             raise ValueError("Unexpected label type.")
 
-def load_snapshot(path=DATA):
+def load_snapshot(path=DATA, *, check_baseline=True):
     with open(path, encoding="utf-8") as file:
         data = json.load(file)
     exact(data, TOP)
-    if data["schema_version"] != 1:
+    if data["schema_version"] != 2:
         raise ValueError("Unsupported snapshot version.")
     if data["data_license"] != "CC BY-NC-SA 4.0":
         raise ValueError("Unexpected data license.")
-    exact(data["scopes"], {"All","2016","2017","2018"})
-    for scope in data["scopes"].values():
+    exact(data["scopes"], {scope_key(*c) for c in combinations()})
+    for key, scope in data["scopes"].items():
         exact(scope, SCOPE)
         exact(scope["kpi"], KPI)
         numeric(scope["kpi"], KPI)
@@ -74,16 +75,57 @@ def load_snapshot(path=DATA):
         for table in ("trend","categories"):
             if abs(sum(r["revenue"] for r in scope[table])-scope["kpi"]["total_revenue"])>0.03:
                 raise ValueError("Revenue reconciliation failed.")
-    if data["scopes"]["All"]["kpi"]["total_orders"]!=99441:
-        raise ValueError("Expected original dataset order count.")
-    if abs(data["scopes"]["All"]["kpi"]["total_revenue"]-13221498.11)>.02:
-        raise ValueError("Expected original dataset revenue.")
-    if sum(data["scopes"][y]["kpi"]["total_orders"] for y in ("2016","2017","2018"))!=99441:
-        raise ValueError("Year totals do not reconcile.")
+        k=scope["kpi"]
+        c=scope["customer_metrics"]
+        if not 0 <= k["delivered_orders"] <= k["total_orders"] or not 0 <= k["unique_customers"] <= k["total_orders"]:
+            raise ValueError(f"Order counts inconsistent: {key}")
+        if not 0 <= c["repeat_customers"] <= c["delivered_customers"] <= k["unique_customers"]:
+            raise ValueError(f"Customer counts inconsistent: {key}")
+        if c["delivered_customers"] != sum(x["customers"] for x in scope["segments"]):
+            raise ValueError(f"Segment counts inconsistent: {key}")
+        if abs(sum(x["revenue"] for x in scope["segments"])-k["total_revenue"])>.03:
+            raise ValueError(f"Segment revenue mismatch: {key}")
+        if sum(x["orders"] for x in op["statuses"]) != k["total_orders"]:
+            raise ValueError(f"Status totals inconsistent: {key}")
+        if sum(x["delivered_orders"] for x in op["delivery_by_state"]) != op["valid_deliveries"]:
+            raise ValueError(f"Delivery counts inconsistent: {key}")
+        for actual,numerator,denominator,factor in (
+            (k["average_order_value"],k["total_revenue"],k["delivered_orders"],1),
+            (k["delivery_completion_rate"],k["delivered_orders"],k["total_orders"],100),
+            (c["repeat_rate"],c["repeat_customers"],c["delivered_customers"],100),
+        ):
+            expected=numerator/denominator*factor if denominator else 0
+            if abs(actual-expected)>.011:
+                raise ValueError(f"Ratio mismatch: {key}")
+    # Additive metrics must reconcile along each independent filter dimension.
+    for dimension, choices in enumerate((YEARS, MONTHS, STATES)):
+        for combo in combinations():
+            if combo[dimension] != "All":
+                continue
+            parent=data["scopes"][scope_key(*combo)]["kpi"]
+            children=[]
+            for choice in choices[1:]:
+                selected=list(combo)
+                selected[dimension]=choice
+                children.append(data["scopes"][scope_key(*selected)]["kpi"])
+            for metric,tol in (("total_orders",0),("delivered_orders",0),("total_revenue",.05)):
+                if abs(parent[metric]-sum(c[metric] for c in children))>tol:
+                    raise ValueError(f"Filter reconciliation failed: {combo} {metric}")
+    if check_baseline:
+        for year, orders, revenue in (("All",99441,13221498.11),
+                ("2016",329,40470.98),("2017",45101,5962902.01),("2018",54011,7218125.12)):
+            k=data["scopes"][scope_key(year,"All","All")]["kpi"]
+            if k["total_orders"]!=orders or abs(k["total_revenue"]-revenue)>.02:
+                raise ValueError(f"Expected original dataset baseline: {year}")
+        k=data["scopes"][scope_key("All","All","All")]["kpi"]
+        if k["unique_customers"]!=96096 or k["delivered_orders"]!=96478:
+            raise ValueError("Expected original full-dataset customer and delivery counts.")
     return data
 
 if __name__=="__main__":
     info=load_snapshot()
-    for year,scope in info["scopes"].items():
+    for year in YEARS:
+        scope=info["scopes"][scope_key(year,"All","All")]
         print(f"PASS {year}: {scope['kpi']['total_orders']:,} orders")
+    print(f"Validated {len(info['scopes']):,} filter combinations.")
     print("PUBLIC DATA VALIDATION PASSED (expected aggregate schema and revenue reconciliation).")
